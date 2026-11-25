@@ -23,6 +23,8 @@ Para acrescentar: escrever a regra em 1 a 2 linhas, no tema certo, sem repetir u
 - [React, Vue e Vite](#react-vue-e-vite)
 - [Permissões do agente](#permissões-do-agente)
 - [Issues e Projects](#issues-e-projects)
+- [Documentos e roteiros](#documentos-e-roteiros)
+- [Contexto e tokens](#contexto-e-tokens)
 
 ## Análise e honestidade dos documentos
 
@@ -293,3 +295,9 @@ Para acrescentar: escrever a regra em 1 a 2 linhas, no tema certo, sem repetir u
 ## Documentos e roteiros
 
 - Texto com fato verificável (número, data, commit, PR, comando) passa por um revisor de fatos que não escreveu o texto e recebe só o texto e as fontes. Nos roteiros 3 a 7 ele achou de 5 a 6 erros por roteiro, entre eles um commit cujo diff mostrava uma credencial antiga. (studio-d#39, #40, #41, #42 e #44, 12/11/2026; engenharia#9)
+
+## Contexto e tokens
+
+- Antes de cada pulso, gravar o estado num checkpoint de memória: as branches locais, o que cada uma espera e o próximo passo. A sessão arquitetura de IA foi compactada em 24/11, retomou pelo checkpoint, sem redescobrir as branches, e fechou 4 pulsos seguidos (24/11, às 20h43 e às 22h43, e 25/11, às 08h18 e às 14h43) com 1 commit local cada e 0 escritas no GitHub. (engenharia, 25/11/2026)
+- A mensagem entre sessões aponta o arquivo em vez de copiar o conteúdo: o plano da janela do #54 e o corpo do PR ficaram num arquivo local, e a mensagem ao Líder teve 5 linhas com o caminho. A economia na sessão que recebe ainda não foi medida, e a ação 1 do [estudo de tokens](eficiencia-tokens-estudo-2026-11-24.md) mede isso pelo `/usage`. (engenharia, 25/11/2026)
+- Os lembretes únicos e o pedido de R19 em lote funcionaram em 25/11, pelo relato do Líder de TODOS. Esta sessão não mediu o efeito [A CONFIRMAR com o Líder e a medida]. (engenharia, 25/11/2026)
