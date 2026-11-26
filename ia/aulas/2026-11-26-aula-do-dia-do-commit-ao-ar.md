@@ -1,7 +1,7 @@
 # Aula do dia · 26/11/2026 · Do commit ao ar: o fluxo Git, o CI e a revisão
 
 **Para quem:** o responsável. **Nível:** básico, como na aula de 25/11 [A CONFIRMAR com o responsável].
-**Formato:** um roteiro para ouvir, em cerca de 15 a 18 minutos, com frases curtas. Cada bloco traz o tempo aproximado.
+**Formato:** um roteiro para ouvir, em cerca de 10 a 13 minutos, com frases curtas. Cada bloco traz o tempo aproximado.
 **Por que hoje:** é quinta-feira, o dia do merge da sprint na `main`.
 **Liga com:** a [aula de 25/11](2026-11-25-aula-do-dia-fullstack-regras-ia.md), que dizia que "uma correção só termina quando você confere o que está no ar". Hoje a aula mostra o caminho até lá.
 

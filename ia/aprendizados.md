@@ -293,3 +293,9 @@ Para acrescentar: escrever a regra em 1 a 2 linhas, no tema certo, sem repetir u
 ## Documentos e roteiros
 
 - Texto com fato verificável (número, data, commit, PR, comando) passa por um revisor de fatos que não escreveu o texto e recebe só o texto e as fontes. Nos roteiros 3 a 7 ele achou de 5 a 6 erros por roteiro, entre eles um commit cujo diff mostrava uma credencial antiga. (studio-d#39, #40, #41, #42 e #44, 12/11/2026; engenharia#9)
+
+## Scripts longos em segundo plano (Decisão LIDER 158, 26/11/2026)
+- **O que houve:** em 25/11, o `TaskStop` das 17h14 não matou o bash do `ordem157.sh` no Windows, e o script mesclou 4 PRs na main até 17h38, de noite e sem o ok final dele (Desvio R12).
+- **Regra fixa:** nenhum script que escreve no GitHub (merge, label, issue em lote) roda em segundo plano sem um **arquivo de parada**. A cada item, o script confere `[ -f PARAR ] && { echo "PAROU $(date +%H:%M)" >> log; exit 0; }`.
+- **Para parar:** cria o arquivo `PARAR`, espera a linha "PAROU" no log e confirma com `ps` que o processo sumiu. Só então diz "parado".
+- **O `TaskStop` sozinho não basta** no Git Bash do Windows.
