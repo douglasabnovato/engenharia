@@ -1,8 +1,8 @@
 # Aula do dia · 25/11/2026 · Fullstack, regras de negócio e arquitetura de IA
 
-**Para quem:** o responsável. **Nível:** básico, pela estratégia do Líder de TODOS de 25/11 [A CONFIRMAR com o responsável].
+**Para quem:** o responsável. **Nível:** básico, pela estratégia do Líder de TODOS de 25/11 [A CONFIRMAR o nível].
 **Formato:** roteiro para ouvir, em cerca de 20 minutos. Frases curtas. Cada bloco tem o tempo aproximado.
-**Aulas de apoio, para ler:** [fullstack](../../aprendizado/aula-fullstack-01-rascunho.md), [regras de negócio](../../aprendizado/aula-regras-de-negocio-01-rascunho.md) e [arquitetura de IA](../../aprendizado/aula-arquitetura-ia-01-rascunho.md). Elas estão só no local, e os links passam a funcionar quando os rascunhos subirem.
+**Aulas de apoio, para ler:** [fullstack](../../aprendizado/aula-fullstack-01-rascunho.md), [regras de negócio](../../aprendizado/aula-regras-de-negocio-01-rascunho.md) e [arquitetura de IA](../../aprendizado/aula-arquitetura-ia-01-rascunho.md).
 
 **Nota da dona:** o exemplo real vem do próprio `engenharia`, que é público: a regra das 10 escritas por hora. Exemplos de contextos separados ficam fora deste repositório (R10).
 

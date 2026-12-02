@@ -59,13 +59,13 @@ As donas não conversam entre si nem com os Esp; um Esp não fala com outro Esp.
 
 ### 2.2 A R19: a revisão em PDCA
 
-A regra R19 diz que um PR de risco (script, workflow, hook) é revisado pelo Esp da disciplina antes do merge na integração. A revisão segue o PDCA (planejar, fazer, checar, agir) e termina num veredito: "aprovado", "aprovado com ressalvas" ou "mudanças pedidas".
+A regra R19 diz que um PR de risco (script, workflow, hook) é revisado pelo Esp da disciplina antes do merge na integração. A revisão segue o PDCA (planejar, fazer, checar, agir) e termina num veredito: "aprovado", "aprovado com ressalvas" ou "pedir mudanças" (como no `ia/arquitetura-de-codes.md`). O merge espera o veredito aprovado, com ou sem ressalvas.
 
 **Um caso real:** no [engenharia#66](https://github.com/douglasabnovato/engenharia/pull/66), a dona levou para Node o verificador de links. O Esp QA pediu ressalvas, entre elas a checagem da caixa das letras no nome dos arquivos. Na reconferência, o Esp QA reabriu uma delas: com a raiz `.`, a checagem não funcionava. A correção foi usar `path.resolve` e um teste com 4 casos. A dona tinha conferido o próprio código e não viu. Esse é o ponto 1.4 na prática.
 
-**Uma medida:** na recontagem da Esp Dados de 24/11, a R19 teve 242 achados nos 4 projetos, e 171 deles (76%) viraram mudança no código. Só no `engenharia` foram 49 achados e 44 mudanças.
+**Uma medida:** na recontagem da Esp Dados de 24/11, a R19 teve 242 achados nos 4 projetos, e 171 deles viraram mudança no código. Isso dá 70,7% (171 ÷ 242). O estudo de origem fala em 76%, e qual dos 2 vale está [A CONFIRMAR com a Esp Dados]. A fonte é o estudo local da qualidade das revisões, de 24/11. Só no `engenharia` foram 49 achados e 44 mudanças.
 
-PR só de documentação não passa pelo Esp: tem a autorrevisão da dona, como no [engenharia#86](https://github.com/douglasabnovato/engenharia/pull/86).
+Um PR só de documentação tem a autorrevisão da dona, salvo quando o Líder pede a R19, como no [engenharia#86](https://github.com/douglasabnovato/engenharia/pull/86).
 
 ### 2.3 Por que várias sessões curtas custam menos
 
@@ -142,7 +142,7 @@ No ciclo 15 da noite de 23/11, a "arquitetura de IA" fez 13 escritas no GitHub n
 |---|---|
 | **Sessão** | uma conversa do Claude Code, com o seu próprio contexto |
 | **Contexto (janela de contexto)** | tudo o que o modelo lê a cada pedido: as instruções, as ferramentas, os arquivos carregados e a conversa |
-| **Token** | o pedaço de texto que o modelo conta e cobra. Uma palavra em português dá de 1 a 3 tokens |
+| **Token** | o pedaço de texto que o modelo conta e cobra. Uma palavra em português dá de 1 a 3 tokens [HIPÓTESE, sem fonte medida] |
 | **Cache de prompt** | a parte do início do contexto que fica guardada por um tempo e custa menos para reler |
 | **TTL** | o tempo de vida do cache (5 minutos ou 1 hora) |
 | **Compactar** | resumir a conversa para caber na janela. Libera espaço, mas perde detalhes |

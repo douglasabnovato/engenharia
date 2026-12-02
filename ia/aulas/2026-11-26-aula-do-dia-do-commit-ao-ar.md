@@ -1,6 +1,6 @@
 # Aula do dia · 26/11/2026 · Do commit ao ar: o fluxo Git, o CI e a revisão
 
-**Para quem:** o responsável. **Nível:** básico, como na aula de 25/11 [A CONFIRMAR com o responsável].
+**Para quem:** o responsável. **Nível:** básico, como na aula de 25/11 [A CONFIRMAR o nível].
 **Formato:** um roteiro para ouvir, em cerca de 10 a 13 minutos, com frases curtas. Cada bloco traz o tempo aproximado.
 **Por que hoje:** é quinta-feira, o dia do merge da sprint na `main`.
 **Liga com:** a [aula de 25/11](2026-11-25-aula-do-dia-fullstack-regras-ia.md), que dizia que "uma correção só termina quando você confere o que está no ar". Hoje a aula mostra o caminho até lá.
@@ -112,11 +112,12 @@ A revisão confere o resto: a ideia, a borda, o caso esquecido.
 
 No nosso projeto, a regra é a R19.
 Um PR de risco, como um script ou um workflow, é revisado pelo especialista da disciplina.
-A revisão termina num veredito: aprovado, aprovado com ressalvas ou mudanças pedidas.
-O merge na sprint só acontece com o CI verde e com um veredito de aprovado.
+A revisão termina num veredito: aprovado, aprovado com ressalvas ou pedir mudanças.
+O merge na sprint só acontece com o CI verde e com um veredito de aprovado, com ou sem ressalvas.
 
 E um PR só de documentação?
 Esse tem a autorrevisão da dona, com o que ela conferiu escrito no PR.
+A não ser quando o Líder pede a R19, como nas aulas desta semana.
 
 Duas lições reais, tiradas do nosso arquivo de aprendizados.
 

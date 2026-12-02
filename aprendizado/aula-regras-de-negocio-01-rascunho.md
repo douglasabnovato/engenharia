@@ -73,7 +73,7 @@ Repare que nenhuma das 4 é sobre a linguagem. São todas sobre **a borda e a ex
 
 ### 2.3 O denominador também é regra: a % do MVP
 
-A Decisão 154 diz que a % do painel é **os critérios atendidos ÷ os critérios que se aplicam.** O "que se aplicam" é a exceção da regra, e muda o resultado:
+A proposta da regra 154, que ainda não entrou no repositório e espera a ORDEM 154 (está na branch `feature/2026-11-24-regra-mvp-issues`), diz que a % do painel é **os critérios atendidos ÷ os critérios que se aplicam.** O "que se aplicam" é a exceção da regra, e muda o resultado:
 - No `engenharia`, o [`docs/MVP.md`](../docs/MVP.md) tem 12 critérios: 4 atendem, 5 são parciais e 3 não se aplicam (não há tela nem site).
 - Com o denominador certo, são 4 ÷ 9, ou 44%. Se alguém dividisse pelos 12, daria 33%, e o repositório pareceria pior do que é.
 - Ainda há exceções abertas, como o C2 "no ar" num repositório só de documentação. Elas estão marcadas como pergunta ao responsável, e não decididas por quem calcula.
