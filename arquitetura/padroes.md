@@ -37,6 +37,8 @@ Cada critério recebe uma situação: **Atende**, **Parcial**, **Não atende** o
 | 11 | Testes dos fluxos críticos | Testes automatizados no CI | Log do CI sem `# skipped` nos testes do fluxo principal |
 | 12 | Documentação honesta | Qualquer pessoa roda o projeto | README com comandos conferidos contra o `package.json`; link publicado só se responder hoje |
 
+**API sem tela, critério 8.** Sem interface, o axe e o teclado não se aplicam. O critério atende quando um teste no CI prova três coisas: (1) todo status de erro que a API usa responde no formato do contrato, com uma mensagem em português que diz o que houve, sem texto padrão em inglês nem detalhe interno; (2) as rotas do código e as do contrato OpenAPI são as mesmas, nos dois sentidos; (3) cada status testado está descrito no contrato. Se o projeto ganhar uma tela, valem o axe e o teclado.
+
 **Resumo** no topo do `MVP.md`: `**Resumo:** X de Y aplicáveis atendidos` e `**Finalizado:** sim|não`.
 
 ## 3. Pilhas de referência do portfólio
