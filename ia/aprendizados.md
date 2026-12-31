@@ -108,7 +108,7 @@ Para acrescentar: escrever a regra em 1 a 2 linhas, no tema certo, sem repetir u
 ## Node, npm, pnpm e outras dependências
 
 - `better-sqlite3` 11 não compila no Windows com Node 24; para testar sem mexer no lock: `npm ci --ignore-scripts && npm i --no-save better-sqlite3@12`. Senão, testar só no CI. (aircnc e vizinhos, 06/11/2026)
-- Contar alertas pela API do Dependabot (todos os pacotes), não pelo `npm audit` de um pacote. Com o Dependabot desligado (API 403/404), `npm audit --omit=dev` ou `pnpm audit --prod` é a única fonte: rodar sempre no critério 9. (aircnc, 06/11; components, 09/11/2026)
+- Contar alertas pela API do Dependabot (todos os pacotes), não pelo `npm audit` de um pacote. Com o Dependabot desligado (API 403/404), `npm audit --omit=dev` ou `pnpm audit --prod` é a única fonte: rodar sempre no critério 9, que fica "Parcial" até os alertas serem ligados. (aircnc, 06/11; components, 09/11/2026)
 - `composer audit` pode passar a falhar sem mudança no código; atualizar com `composer update pacote --with pacote:~X.Y.Z` para não trocar de versão maior. (e-commerce-t-shirt, 06/11/2026)
 - No Windows, `pip` falha por caminho longo com Streamlit em venv no scratchpad; rodar localmente só o backend e deixar o teste da interface para o CI, registrando no PR. (biblioteca, 06/11/2026)
 - Dependências envelheceram até exigir migração (13 PRs do Dependabot parados); atualizar toda semana, em passos pequenos. (portfólio, 02/11/2026)
