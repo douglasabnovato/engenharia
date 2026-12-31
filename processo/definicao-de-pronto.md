@@ -21,7 +21,7 @@ Um critério só é "Atende" com **comando, data e resultado**. Exemplos:
 | "Testes passando" | "`npm test` em `backend`: 13 testes, 0 falhas, 09/11/2026" |
 | "Acessível" | "`npx playwright test a11y`: axe sem violações em login e painel, claro e escuro, 09/11/2026" |
 | "Rápido" | "Lighthouse móvel no site publicado, 3 execuções: 2,1 / 2,3 / 2,2 s, mediana 2,2 s, TBT 90 ms, elemento `h1`, 09/11/2026" |
-| "Seguro" | "`npm audit --omit=dev`: 0 vulnerabilidades; Dependabot pela API: 0 alertas abertos, 09/11/2026" |
+| "Seguro" | "`npm audit --omit=dev`: 0 vulnerabilidades; Dependabot pela API: 0 alertas abertos, 09/11/2026". Com os alertas desligados, o critério 9 fica "Parcial" |
 
 Sem evidência, o critério é "Parcial" ou "Não atende".
 
